@@ -81,7 +81,6 @@ java App
 
 * The puzzle generation method is **basic** and does not guarantee a unique solution.
 * The architecture mixes UI and control logic in some parts (can be improved with full MVC separation).
-* String comparisons in event handling should use `.equals()` instead of `==` (recommended improvement).
 * Some parts of the code use fixed values (e.g., grid size = 9), which could be refactored into constants.
 
 ---
@@ -99,7 +98,6 @@ java App
 
 ##  Demo
 
-*(Add screenshots here for better presentation — highly recommended for GitHub)*
 
 ---
 
